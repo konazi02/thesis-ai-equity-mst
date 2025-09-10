@@ -1,0 +1,50 @@
+u,v,sector_u,sector_v,edge_kind,corr,distance
+NVDA,AMD,Technology (AI related),Technology (AI related),intra,0.7318569917960566,0.7323155169787725
+NVDA,AVGO,Technology (AI related),Technology (AI related),intra,0.6811513444170729,0.7985595226192311
+NVDA,MSFT,Technology (AI related),Technology (AI related),intra,0.6451382271166188,0.8424509159391793
+MSFT,AAPL,Technology (AI related),Information Technology,cross,0.644266864927449,0.8434845998268742
+MSFT,AMZN,Technology (AI related),Consumer Discretionary,cross,0.6877029788359952,0.790312623161246
+MSFT,CRM,Technology (AI related),Information Technology,cross,0.5831077954232198,0.9131179601527726
+MSFT,GOOGL,Technology (AI related),Technology (AI related),intra,0.6622064031326559,0.8219411133011222
+MSFT,ORCL,Technology (AI related),Technology (AI related),intra,0.521621639429192,0.978139418049194
+AAPL,COST,Information Technology,Consumer Staples,cross,0.4885784649508671,1.01135704382689
+AAPL,CSCO,Information Technology,Technology (AI related),cross,0.501078971159802,0.99892044612191
+AAPL,MA,Information Technology,Financials,cross,0.5803980408298819,0.916080737893902
+AAPL,TSLA,Information Technology,Automotive,cross,0.5214694826793196,0.9782949630052076
+AMZN,META,Consumer Discretionary,Technology (AI related),cross,0.6172103829477192,0.874973847668924
+AMZN,NFLX,Consumer Discretionary,Communication Services,cross,0.4844489979443021,1.0154319298266112
+JPM,BAC,Financials,Financials,intra,0.8092172380711128,0.6177099026709661
+WMT,COST,Consumer Staples,Consumer Staples,intra,0.5749934232328869,0.9219615792071956
+V,MA,Financials,Financials,intra,0.8873980313681877,0.4745565690869999
+LLY,AZN,Health Care,Health Care,intra,0.3327127640344172,1.1552378421481724
+LLY,NVO,Health Care,Health Care,intra,0.4283978159263686,1.0692073550753671
+MA,ABT,Financials,Health Care,cross,0.4812292599891068,1.0185978009115209
+MA,AXP,Financials,Financials,intra,0.6154753790886454,0.8769545266561484
+MA,LIN,Financials,Materials,cross,0.5833422540392281,0.9128611569792768
+MA,TMUS,Financials,Communication Services,cross,0.3906025026155599,1.1039904867202797
+XOM,CVX,Energy,Energy,intra,0.8469152650924581,0.5533258260872014
+JNJ,ABBV,Health Care,Health Care,intra,0.4406004975186245,1.057732955411124
+JNJ,ABT,Health Care,Health Care,intra,0.466373734099898,1.0330791507915569
+JNJ,KO,Health Care,Consumer Staples,cross,0.473432543651444,1.0262236172964994
+COST,HD,Consumer Staples,Consumer Discretionary,cross,0.5028389023916559,0.9971570564443136
+BAC,AXP,Financials,Financials,intra,0.7018745508376429,0.7721728422605357
+BAC,CVX,Financials,Energy,cross,0.4066640542690877,1.0893447073639384
+BAC,HSBC,Financials,Financials,intra,0.5127409866087145,0.9871767961123128
+BAC,MS,Financials,Financials,intra,0.7728535108417769,0.6740125950725596
+BAC,WFC,Financials,Financials,intra,0.8392724251939896,0.5669701487838851
+PG,KO,Consumer Staples,Consumer Staples,intra,0.6534876649928438,0.8324810328255607
+KO,MCD,Consumer Staples,Consumer Discretionary,cross,0.5421210701239677,0.956952381130882
+KO,PM,Consumer Staples,Consumer Staples,intra,0.4751260481154775,1.0245720588465437
+GE,AXP,Industrials,Financials,cross,0.5243415456211702,0.9753547604629096
+ASML,AMD,Technology (AI related),Technology (AI related),intra,0.7024695347085997,0.771401925446651
+ASML,SAP,Technology (AI related),Technology (AI related),intra,0.5942603470571736,0.9008214617146136
+UNH,MCD,Health Care,Consumer Discretionary,cross,0.2389197032639727,1.233758725793684
+CSCO,IBM,Technology (AI related),Technology (AI related),intra,0.4157957349781359,1.080929475055486
+AXP,TM,Financials,Consumer Discretionary,cross,0.4427339986180254,1.0557139777250035
+SAP,HESAY,Technology (AI related),Consumer Discretionary,cross,0.5675911251398755,0.9299557783681162
+LVMUY,HESAY,Consumer Discretionary,Consumer Discretionary,intra,0.7993876057088223,0.6334230723476652
+LVMUY,LRLCY,Consumer Discretionary,Consumer Staples,cross,0.7048211800741726,0.7683473432319882
+LRLCY,NSRGY,Consumer Staples,Consumer Staples,intra,0.4841618459795542,1.0157146784608813
+RHHBY,NVS,Health Care,Health Care,intra,0.5317299118595702,0.9677500587862858
+AZN,NVS,Health Care,Health Care,intra,0.5614881574761645,0.9364954271365508
+NVS,NSRGY,Health Care,Consumer Staples,cross,0.4924045164338342,1.0075668549194796

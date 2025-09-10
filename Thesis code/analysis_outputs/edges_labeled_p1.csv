@@ -1,0 +1,50 @@
+u,v,sector_u,sector_v,edge_kind,corr,distance
+NVDA,AMD,Technology (AI related),Technology (AI related),intra,0.6692717387908087,0.8132997740184013
+NVDA,ASML,Technology (AI related),Technology (AI related),intra,0.6787319928618505,0.8015834418675944
+NVDA,MSFT,Technology (AI related),Technology (AI related),intra,0.6956786927979223,0.7801555065524792
+MSFT,AAPL,Technology (AI related),Information Technology,cross,0.7598115047225276,0.6930923391258519
+MSFT,ABT,Technology (AI related),Health Care,cross,0.6373347121121378,0.8516634169528033
+MSFT,AMZN,Technology (AI related),Consumer Discretionary,cross,0.7138557906232205,0.7564974677773608
+MSFT,COST,Technology (AI related),Consumer Staples,cross,0.6194576841837367,0.8724016458217663
+MSFT,CRM,Technology (AI related),Information Technology,cross,0.7159881787836786,0.7536734322189172
+MSFT,CSCO,Technology (AI related),Technology (AI related),intra,0.6733402996610376,0.8082817582241509
+MSFT,GOOGL,Technology (AI related),Technology (AI related),intra,0.796087356392379,0.6386120005255476
+MSFT,HD,Technology (AI related),Consumer Discretionary,cross,0.6612476653825321,0.8231067180110582
+MSFT,SAP,Technology (AI related),Technology (AI related),intra,0.600697939830825,0.8936465298642132
+MSFT,TMUS,Technology (AI related),Communication Services,cross,0.5509372699625092,0.9476948137849976
+MSFT,TSLA,Technology (AI related),Automotive,cross,0.4442451091309707,1.0542816425121224
+MSFT,V,Technology (AI related),Financials,cross,0.7226607728540275,0.744767382671895
+GOOGL,META,Technology (AI related),Technology (AI related),intra,0.6800734607902197,0.7999081687416129
+AMZN,NFLX,Consumer Discretionary,Communication Services,cross,0.639661790340688,0.8489266277592098
+AVGO,ASML,Technology (AI related),Technology (AI related),intra,0.7063169086470851,0.7663981880888223
+JPM,AXP,Financials,Financials,intra,0.8274384771132798,0.5874717404041154
+JPM,BAC,Financials,Financials,intra,0.9337295360290192,0.3640617089752252
+JPM,CVX,Financials,Energy,cross,0.7302673840434701,0.7344829691102849
+JPM,HSBC,Financials,Financials,intra,0.6701720891634094,0.8121919857233147
+JPM,MS,Financials,Financials,intra,0.8688557338093339,0.5121411254540414
+WMT,COST,Consumer Staples,Consumer Staples,intra,0.6205404489094615,0.8711596307113163
+V,AXP,Financials,Financials,intra,0.7278755821026287,0.7377322249940981
+V,LIN,Financials,Materials,cross,0.647030710033476,0.8402015115036677
+V,LVMUY,Financials,Consumer Discretionary,cross,0.6247737254406835,0.8662866437378755
+V,MA,Financials,Financials,intra,0.916715411341676,0.4081288734170222
+V,UNH,Financials,Health Care,cross,0.588702882275855,0.9069698095572366
+LLY,JNJ,Health Care,Health Care,intra,0.5460466435617257,0.9528413891496048
+ORCL,CSCO,Technology (AI related),Technology (AI related),intra,0.6034783804583779,0.8905297519360283
+XOM,CVX,Energy,Energy,intra,0.8431978813612011,0.5600037832707898
+JNJ,ABT,Health Care,Health Care,intra,0.6071401663172056,0.8864082960834634
+JNJ,PG,Health Care,Consumer Staples,cross,0.6075554195981188,0.8859397049482333
+HD,MCD,Consumer Discretionary,Consumer Discretionary,intra,0.6294376579730427,0.8608859878368996
+BAC,GE,Financials,Industrials,cross,0.601126651059295,0.8931666685907005
+BAC,WFC,Financials,Financials,intra,0.8550012596764934,0.5385141415478456
+ABBV,UNH,Health Care,Health Care,intra,0.4901314870575387,1.0098202938567449
+PG,KO,Consumer Staples,Consumer Staples,intra,0.6269319362978167,0.8637917152904203
+KO,PM,Consumer Staples,Consumer Staples,intra,0.5477138151956007,0.9510900954214584
+CSCO,IBM,Technology (AI related),Technology (AI related),intra,0.6228899413925739,0.8684584717848356
+MS,TM,Financials,Consumer Discretionary,cross,0.5780321832735993,0.9186596940395292
+LVMUY,HESAY,Consumer Discretionary,Consumer Discretionary,intra,0.7302021759944296,0.7345717446316192
+LVMUY,LRLCY,Consumer Discretionary,Consumer Staples,cross,0.6942320192304721,0.7820076480054756
+LRLCY,NSRGY,Consumer Staples,Consumer Staples,intra,0.6038451850644375,0.8901177617995975
+RHHBY,NSRGY,Health Care,Consumer Staples,cross,0.6227005924096813,0.8686764732514846
+RHHBY,NVO,Health Care,Health Care,intra,0.5422126350312546,0.9568566924767212
+RHHBY,NVS,Health Care,Health Care,intra,0.6746789121212333,0.806623937010013
+AZN,NVS,Health Care,Health Care,intra,0.5685897687511476,0.9288812962363407
